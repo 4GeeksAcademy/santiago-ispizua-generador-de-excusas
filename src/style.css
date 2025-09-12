@@ -2,9 +2,14 @@
 
 div{
     background: white;
+    
+}
+
+#excuse{
     display: flex;
     justify-content: center;
     align-items: center;
-    font-size: 24;
-    margin: 20px;
+    font-size: 25px;
+    margin: 38px;
+    
 }
